@@ -3,7 +3,7 @@
 <h1>Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs</h1>
 
 <div>
-    <a href="URL" target="_blank">Sora&nbsp;Miyamoto</a> | 
+    <a href="[URL](https://www.linkedin.com/in/sora-miyamoto-09b2803a3/)" target="_blank">Sora Miyamoto</a> | 
         <a href="https://daioba.github.io/" target="_blank">Daisuke Oba</a> | 
         <a href="https://www.chokkan.org/index.en.html" target="_blank">Naoaki Okazaki</a>
 </div>
